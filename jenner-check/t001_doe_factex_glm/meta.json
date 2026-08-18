@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_doe_factex_glm",
+  "source_file": "Design of Experiment in SAS/Design_Of_Experiment_Report_Code.sas",
+  "source_blob_sha": "b80f30911eb71a6ce06f018d1667afb46fa85d96",
+  "source_commit": "6ca38c6b580450d46ab6b03f0ccbd58fb526ea73",
+  "notes": "Fractional-factorial design (PROC FACTEX, 2^5 res-V) plus the author's inline-DATALINES pH experiment (26 obs) run through PROC GLM with the full interaction model and Tukey lsmeans, exactly as authored. Dropped only the ranuni(seed=-1)-based random run-order step (data Rand / proc sort), since seed=-1 draws a time-of-day seed and is inherently non-reproducible for a pinned test; the design generation, data, and model/lsmeans analysis are unmodified."
+}

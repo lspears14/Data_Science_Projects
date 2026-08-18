@@ -1,0 +1,502 @@
+                                                        Appendex
+                                        Discriptive by numerical and catogorical
+
+                                                  The MEANS Procedure
+
+                                               Analysis Variable : Price
+
+                                                                                                             N                                                                                                                            CL for Mean    CL for Mean
+        Type         Make       Model        Trim               Type         Cylinder  Liter               Obs              N         N Miss           Mean        Std Dev         Median        Minimum        Maximum          Range      Lower 95%      Upper 95%  Coeff of Variation
+        --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+        Convertible  Cadillac   XLR-V8       Hardtop_Conv_2D    Convertible  8         4.6                   2              2              0      61378.730      13260.713      61378.730      52001.990      70755.470      18753.480     -57764.048     180521.508              21.605
+        Convertible  Chevrolet  Corvette     Conv_2D            Convertible  8         6                     1              1              0      36970.900              .      36970.900      36970.900      36970.900          0.000              .              .                   .
+        Convertible  SAAB       9_3          Linear_Conv_2D     Convertible  4         2                     1              1              0      31969.070              .      31969.070      31969.070      31969.070          0.000              .              .                   .
+        Convertible  SAAB       9_3_HO       Aero_Conv_2D       Convertible  4         2                     1              1              0      33358.770              .      33358.770      33358.770      33358.770          0.000              .              .                   .
+        Convertible  SAAB       9_3_HO       Arc_Conv_2D        Convertible  4         2                     1              1              0      28777.960              .      28777.960      28777.960      28777.960          0.000              .              .                   .
+        Coupe        Chevrolet  Cobalt       LS_Coupe_2D        Coupe        4         2.2                   1              1              0      13699.040              .      13699.040      13699.040      13699.040          0.000              .              .                   .
+        Coupe        Chevrolet  Corvette     Coupe_2D           Coupe        8         6                     1              1              0      34739.210              .      34739.210      34739.210      34739.210          0.000              .              .                   .
+        Coupe        Chevrolet  Monte_Carlo  LS_Coupe_2D        Coupe        6         3.8                   1              1              0      17515.400              .      17515.400      17515.400      17515.400          0.000              .              .                   .
+        Coupe        Chevrolet  Monte_Carlo  SS_Coupe_2D        Coupe        6         3.8                   1              1              0      20047.950              .      20047.950      20047.950      20047.950          0.000              .              .                   .
+        Coupe        Pontiac    GTO          Coupe_2D           Coupe        8         5.7                   2              2              0      28873.300       4732.369      28873.300      25527.010      32219.590       6692.580     -13645.346      71391.946              16.390
+        Coupe        Pontiac    Grand_Am     GT_Coupe_2D        Coupe        6         3.4                   2              2              0      16023.275       1088.103      16023.275      15253.870      16792.680       1538.810       6247.058      25799.492               6.791
+        Coupe        Pontiac    Sunfire      Coupe_2D           Coupe        4         2.2                   2              2              0      12647.805        257.804      12647.805      12465.510      12830.100        364.590      10331.527      14964.083               2.038
+        Hatchback    Chevrolet  Malibu       LS_MAXX_Hback_4D   Hatchback    6         3.5                   1              1              0      18957.890              .      18957.890      18957.890      18957.890          0.000              .              .                   .
+        Hatchback    Chevrolet  Malibu       MAXX_Hback_4D      Hatchback    6         3.5                   1              1              0      16860.090              .      16860.090      16860.090      16860.090          0.000              .              .                   .
+        Sedan        Buick      Century      Sedan_4D           Sedan        6         3.1                   2              2              0      17428.070        161.178      17428.070      17314.100      17542.040        227.940      15979.944      18876.196               0.925
+        Sedan        Buick      Lacrosse     CXS_Sedan_4D       Sedan        6         3.8                   1              1              0      22230.030              .      22230.030      22230.030      22230.030          0.000              .              .                   .
+        Sedan        Buick      Lacrosse     CX_Sedan_4D        Sedan        6         3.6                   1              1              0      17808.200              .      17808.200      17808.200      17808.200          0.000              .              .                   .
+        Sedan        Buick      Lesabre      Custom_Sedan_4D    Sedan        6         3.8                   1              1              0      17772.970              .      17772.970      17772.970      17772.970          0.000              .              .                   .
+        Sedan        Buick      Lesabre      Limited_Sedan_4D   Sedan        6         3.8                   1              1              0      19641.740              .      19641.740      19641.740      19641.740          0.000              .              .                   .
+        Sedan        Buick      Park_Avenue  Sedan_4D           Sedan        6         3.8                   2              2              0      23077.065        588.334      23077.065      22661.050      23493.080        832.030      17791.093      28363.037               2.549
+        Sedan        Cadillac   CST-V        Sedan_4D           Sedan        8         5.7                   2              2              0      46311.105       4153.623      46311.105      43374.050      49248.160       5874.110       8992.283      83629.927               8.969
+        Sedan        Cadillac   CTS          Sedan_4D           Sedan        6         2.8                   2              2              0      29216.440       1663.554      29216.440      28040.130      30392.750       2352.620      14270.004      44162.876               5.694
+        Sedan        Cadillac   Deville      DHS_Sedan_4D       Sedan        8         4.6                   2              2              0      40068.645        377.729      40068.645      39801.550      40335.740        534.190      36674.881      43462.409               0.943
+        Sedan        Cadillac   STS-V6       Sedan_4D           Sedan        6         3.6                   2              2              0      39632.035       1887.374      39632.035      38297.460      40966.610       2669.150      22674.652      56589.418               4.762
+        Sedan        Cadillac   STS-V8       Sedan_4D           Sedan        8         4.6                   2              2              0      41207.190       4240.788      41207.190      38208.500      44205.880       5997.380       3105.221      79309.159              10.291
+        Sedan        Chevrolet  AVEO         LS_Sedan_4D        Sedan        4         1.6                   1              1              0      11318.010              .      11318.010      11318.010      11318.010          0.000              .              .                   .
+        Sedan        Chevrolet  AVEO         LT_Sedan_4D        Sedan        4         1.6                   1              1              0      11169.920              .      11169.920      11169.920      11169.920          0.000              .              .                   .
+        Sedan        Chevrolet  Cavalier     LS_Sport_Sedan_4D  Sedan        4         2.2                   2              2              0      13977.455        409.351      13977.455      13688.000      14266.910        578.910      10299.581      17655.329               2.929
+        Sedan        Chevrolet  Classic      Sedan_4D           Sedan        4         2.2                   2              2              0      12770.535        553.530      12770.535      12379.130      13161.940        782.810       7797.263      17743.807               4.334
+        Sedan        Chevrolet  Cobalt       LS_Sedan_4D        Sedan        4         2.2                   1              1              0      13545.030              .      13545.030      13545.030      13545.030          0.000              .              .                   .
+        Sedan        Chevrolet  Impala       SS_Sedan_4D        Sedan        6         3.8                   2              2              0      23022.995        181.804      23022.995      22894.440      23151.550        257.110      21389.549      24656.441               0.790
+        Sedan        Pontiac    Bonneville   SE_Sedan_4D        Sedan        6         3.8                   1              1              0      20127.040              .      20127.040      20127.040      20127.040          0.000              .              .                   .
+        Sedan        Pontiac    Bonneville   SLE_Sedan_4D       Sedan        6         3.8                   1              1              0      22460.530              .      22460.530      22460.530      22460.530          0.000              .              .                   .
+        Sedan        Pontiac    G6           GT_Sedan_4D        Sedan        6         3.5                   1              1              0      18158.080              .      18158.080      18158.080      18158.080          0.000              .              .                   .
+        Sedan        Pontiac    G6           Sedan_4D           Sedan        6         3.5                   1              1              0      21383.070              .      21383.070      21383.070      21383.070          0.000              .              .                   .
+        Sedan        Pontiac    Grand_Prix   GTP_Sedan_4D       Sedan        6         3.8                   1              1              0      21230.980              .      21230.980      21230.980      21230.980          0.000              .              .                   .
+        Sedan        Pontiac    Grand_Prix   Sedan_4D           Sedan        6         3.8                   1              1              0      15979.010              .      15979.010      15979.010      15979.010          0.000              .              .                   .
+        Sedan        SAAB       9_3          Linear_Sedan_4D    Sedan        4         2                     1              1              0      26337.830              .      26337.830      26337.830      26337.830          0.000              .              .                   .
+        Sedan        SAAB       9_5          Arc_Sedan_4D       Sedan        4         2.3                   1              1              0      31002.730              .      31002.730      31002.730      31002.730          0.000              .              .                   .
+        Sedan        SAAB       9_5_HO       Aero_Sedan_4D      Sedan        4         2.3                   1              1              0      28185.780              .      28185.780      28185.780      28185.780          0.000              .              .                   .
+        Wagon        Pontiac    Vibe         GT_Sportwagon      Wagon        4         1.8                   1              1              0      16353.100              .      16353.100      16353.100      16353.100          0.000              .              .                   .
+        Wagon        Pontiac    Vibe         Sportwagon_4D      Wagon        4         1.8                   1              1              0      15622.120              .      15622.120      15622.120      15622.120          0.000              .              .                   .
+        Wagon        SAAB       9-2X_AWD     Linear_Wagon_4D    Wagon        4         2.5                   2              2              0      23301.845         38.700      23301.845      23274.480      23329.210         54.730      22954.140      23649.550               0.166
+        Wagon        SAAB       9_5          Arc_Wagon_4D       Wagon        4         2.3                   1              1              0      28678.080              .      28678.080      28678.080      28678.080          0.000              .              .                   .
+        Wagon        SAAB       9_5_HO       Aero_Wagon_4D      Wagon        4         2.3                   1              1              0      29908.180              .      29908.180      29908.180      29908.180          0.000              .              .                   .
+        --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+                                              Analysis Variable : Mileage
+
+                                                                                                             N                                                                                                                            CL for Mean    CL for Mean
+        Type         Make       Model        Trim               Type         Cylinder  Liter               Obs              N         N Miss           Mean        Std Dev         Median        Minimum        Maximum          Range      Lower 95%      Upper 95%  Coeff of Variation
+        --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+        Convertible  Cadillac   XLR-V8       Hardtop_Conv_2D    Convertible  8         4.6                   2              2              0      21637.000      29774.852      21637.000        583.000      42691.000      42108.000    -245879.435     289153.435             137.611
+        Convertible  Chevrolet  Corvette     Conv_2D            Convertible  8         6                     1              1              0      30502.000              .      30502.000      30502.000      30502.000          0.000              .              .                   .
+        Convertible  SAAB       9_3          Linear_Conv_2D     Convertible  4         2                     1              1              0      24559.000              .      24559.000      24559.000      24559.000          0.000              .              .                   .
+        Convertible  SAAB       9_3_HO       Aero_Conv_2D       Convertible  4         2                     1              1              0      17590.000              .      17590.000      17590.000      17590.000          0.000              .              .                   .
+        Convertible  SAAB       9_3_HO       Arc_Conv_2D        Convertible  4         2                     1              1              0      48991.000              .      48991.000      48991.000      48991.000          0.000              .              .                   .
+        Coupe        Chevrolet  Cobalt       LS_Coupe_2D        Coupe        4         2.2                   1              1              0      25845.000              .      25845.000      25845.000      25845.000          0.000              .              .                   .
+        Coupe        Chevrolet  Corvette     Coupe_2D           Coupe        8         6                     1              1              0      25747.000              .      25747.000      25747.000      25747.000          0.000              .              .                   .
+        Coupe        Chevrolet  Monte_Carlo  LS_Coupe_2D        Coupe        6         3.8                   1              1              0      18602.000              .      18602.000      18602.000      18602.000          0.000              .              .                   .
+        Coupe        Chevrolet  Monte_Carlo  SS_Coupe_2D        Coupe        6         3.8                   1              1              0      24665.000              .      24665.000      24665.000      24665.000          0.000              .              .                   .
+        Coupe        Pontiac    GTO          Coupe_2D           Coupe        8         5.7                   2              2              0      23697.500      18077.185      23697.500      10915.000      36480.000      25565.000    -138719.562     186114.562              76.283
+        Coupe        Pontiac    Grand_Am     GT_Coupe_2D        Coupe        6         3.4                   2              2              0      16494.000       6255.067      16494.000      12071.000      20917.000       8846.000     -39705.544      72693.544              37.923
+        Coupe        Pontiac    Sunfire      Coupe_2D           Coupe        4         2.2                   2              2              0      20880.500       4314.058      20880.500      17830.000      23931.000       6101.000     -17879.778      59640.778              20.661
+        Hatchback    Chevrolet  Malibu       LS_MAXX_Hback_4D   Hatchback    6         3.5                   1              1              0       5936.000              .       5936.000       5936.000       5936.000          0.000              .              .                   .
+        Hatchback    Chevrolet  Malibu       MAXX_Hback_4D      Hatchback    6         3.5                   1              1              0      22841.000              .      22841.000      22841.000      22841.000          0.000              .              .                   .
+        Sedan        Buick      Century      Sedan_4D           Sedan        6         3.1                   2              2              0       8678.000        646.296       8678.000       8221.000       9135.000        914.000       2871.264      14484.736               7.448
+        Sedan        Buick      Lacrosse     CXS_Sedan_4D       Sedan        6         3.8                   1              1              0      22102.000              .      22102.000      22102.000      22102.000          0.000              .              .                   .
+        Sedan        Buick      Lacrosse     CX_Sedan_4D        Sedan        6         3.6                   1              1              0      32896.000              .      32896.000      32896.000      32896.000          0.000              .              .                   .
+        Sedan        Buick      Lesabre      Custom_Sedan_4D    Sedan        6         3.8                   1              1              0      25052.000              .      25052.000      25052.000      25052.000          0.000              .              .                   .
+        Sedan        Buick      Lesabre      Limited_Sedan_4D   Sedan        6         3.8                   1              1              0      31324.000              .      31324.000      31324.000      31324.000          0.000              .              .                   .
+        Sedan        Buick      Park_Avenue  Sedan_4D           Sedan        6         3.8                   2              2              0      20279.000        246.073      20279.000      20105.000      20453.000        348.000      18068.120      22489.880               1.213
+        Sedan        Cadillac   CST-V        Sedan_4D           Sedan        8         5.7                   2              2              0      15942.000      13091.375      15942.000       6685.000      25199.000      18514.000    -101679.337     133563.337              82.119
+        Sedan        Cadillac   CTS          Sedan_4D           Sedan        6         2.8                   2              2              0      22966.500       6388.710      22966.500      18449.000      27484.000       9035.000     -34433.780      80366.780              27.818
+        Sedan        Cadillac   Deville      DHS_Sedan_4D       Sedan        8         4.6                   2              2              0      14419.000        458.205      14419.000      14095.000      14743.000        648.000      10302.190      18535.810               3.178
+        Sedan        Cadillac   STS-V6       Sedan_4D           Sedan        6         3.6                   2              2              0      12115.000       6560.537      12115.000       7476.000      16754.000       9278.000     -46829.084      71059.084              54.152
+        Sedan        Cadillac   STS-V8       Sedan_4D           Sedan        8         4.6                   2              2              0      23203.500      11454.423      23203.500      15104.000      31303.000      16199.000     -79710.405     126117.405              49.365
+        Sedan        Chevrolet  AVEO         LS_Sedan_4D        Sedan        4         1.6                   1              1              0      11156.000              .      11156.000      11156.000      11156.000          0.000              .              .                   .
+        Sedan        Chevrolet  AVEO         LT_Sedan_4D        Sedan        4         1.6                   1              1              0      22380.000              .      22380.000      22380.000      22380.000          0.000              .              .                   .
+        Sedan        Chevrolet  Cavalier     LS_Sport_Sedan_4D  Sedan        4         2.2                   2              2              0      13690.500       7177.841      13690.500       8615.000      18766.000      10151.000     -50799.842      78180.842              52.429
+        Sedan        Chevrolet  Classic      Sedan_4D           Sedan        4         2.2                   2              2              0      26172.000       7109.252      26172.000      21145.000      31199.000      10054.000     -37702.091      90046.091              27.164
+        Sedan        Chevrolet  Cobalt       LS_Sedan_4D        Sedan        4         2.2                   1              1              0      27431.000              .      27431.000      27431.000      27431.000          0.000              .              .                   .
+        Sedan        Chevrolet  Impala       SS_Sedan_4D        Sedan        6         3.8                   2              2              0      27106.000       1179.454      27106.000      26272.000      27940.000       1668.000      16509.025      37702.975               4.351
+        Sedan        Pontiac    Bonneville   SE_Sedan_4D        Sedan        6         3.8                   1              1              0      18419.000              .      18419.000      18419.000      18419.000          0.000              .              .                   .
+        Sedan        Pontiac    Bonneville   SLE_Sedan_4D       Sedan        6         3.8                   1              1              0       8928.000              .       8928.000       8928.000       8928.000          0.000              .              .                   .
+        Sedan        Pontiac    G6           GT_Sedan_4D        Sedan        6         3.5                   1              1              0      28354.000              .      28354.000      28354.000      28354.000          0.000              .              .                   .
+        Sedan        Pontiac    G6           Sedan_4D           Sedan        6         3.5                   1              1              0       7287.000              .       7287.000       7287.000       7287.000          0.000              .              .                   .
+        Sedan        Pontiac    Grand_Prix   GTP_Sedan_4D       Sedan        6         3.8                   1              1              0      11229.000              .      11229.000      11229.000      11229.000          0.000              .              .                   .
+        Sedan        Pontiac    Grand_Prix   Sedan_4D           Sedan        6         3.8                   1              1              0      21974.000              .      21974.000      21974.000      21974.000          0.000              .              .                   .
+        Sedan        SAAB       9_3          Linear_Sedan_4D    Sedan        4         2                     1              1              0      16068.000              .      16068.000      16068.000      16068.000          0.000              .              .                   .
+        Sedan        SAAB       9_5          Arc_Sedan_4D       Sedan        4         2.3                   1              1              0      15087.000              .      15087.000      15087.000      15087.000          0.000              .              .                   .
+        Sedan        SAAB       9_5_HO       Aero_Sedan_4D      Sedan        4         2.3                   1              1              0      19854.000              .      19854.000      19854.000      19854.000          0.000              .              .                   .
+        Wagon        Pontiac    Vibe         GT_Sportwagon      Wagon        4         1.8                   1              1              0      16078.000              .      16078.000      16078.000      16078.000          0.000              .              .                   .
+        Wagon        Pontiac    Vibe         Sportwagon_4D      Wagon        4         1.8                   1              1              0      23217.000              .      23217.000      23217.000      23217.000          0.000              .              .                   .
+        Wagon        SAAB       9-2X_AWD     Linear_Wagon_4D    Wagon        4         2.5                   2              2              0      23417.000       2546.999      23417.000      21616.000      25218.000       3602.000        533.125      46300.875              10.877
+        Wagon        SAAB       9_5          Arc_Wagon_4D       Wagon        4         2.3                   1              1              0      25380.000              .      25380.000      25380.000      25380.000          0.000              .              .                   .
+        Wagon        SAAB       9_5_HO       Aero_Wagon_4D      Wagon        4         2.3                   1              1              0      19830.000              .      19830.000      19830.000      19830.000          0.000              .              .                   .
+        --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+                                               Analysis Variable : Cruise
+
+                                                                                                             N                                                                                                                            CL for Mean    CL for Mean
+        Type         Make       Model        Trim               Type         Cylinder  Liter               Obs              N         N Miss           Mean        Std Dev         Median        Minimum        Maximum          Range      Lower 95%      Upper 95%  Coeff of Variation
+        --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+        Convertible  Cadillac   XLR-V8       Hardtop_Conv_2D    Convertible  8         4.6                   2              2              0          1.000          0.000          1.000          1.000          1.000          0.000          1.000          1.000               0.000
+        Convertible  Chevrolet  Corvette     Conv_2D            Convertible  8         6                     1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Convertible  SAAB       9_3          Linear_Conv_2D     Convertible  4         2                     1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Convertible  SAAB       9_3_HO       Aero_Conv_2D       Convertible  4         2                     1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Convertible  SAAB       9_3_HO       Arc_Conv_2D        Convertible  4         2                     1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Coupe        Chevrolet  Cobalt       LS_Coupe_2D        Coupe        4         2.2                   1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Coupe        Chevrolet  Corvette     Coupe_2D           Coupe        8         6                     1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Coupe        Chevrolet  Monte_Carlo  LS_Coupe_2D        Coupe        6         3.8                   1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Coupe        Chevrolet  Monte_Carlo  SS_Coupe_2D        Coupe        6         3.8                   1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Coupe        Pontiac    GTO          Coupe_2D           Coupe        8         5.7                   2              2              0          1.000          0.000          1.000          1.000          1.000          0.000          1.000          1.000               0.000
+        Coupe        Pontiac    Grand_Am     GT_Coupe_2D        Coupe        6         3.4                   2              2              0          1.000          0.000          1.000          1.000          1.000          0.000          1.000          1.000               0.000
+        Coupe        Pontiac    Sunfire      Coupe_2D           Coupe        4         2.2                   2              2              0          0.500          0.707          0.500          0.000          1.000          1.000         -5.853          6.853             141.421
+        Hatchback    Chevrolet  Malibu       LS_MAXX_Hback_4D   Hatchback    6         3.5                   1              1              0          0.000              .          0.000          0.000          0.000          0.000              .              .                   .
+        Hatchback    Chevrolet  Malibu       MAXX_Hback_4D      Hatchback    6         3.5                   1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Sedan        Buick      Century      Sedan_4D           Sedan        6         3.1                   2              2              0          1.000          0.000          1.000          1.000          1.000          0.000          1.000          1.000               0.000
+        Sedan        Buick      Lacrosse     CXS_Sedan_4D       Sedan        6         3.8                   1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Sedan        Buick      Lacrosse     CX_Sedan_4D        Sedan        6         3.6                   1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Sedan        Buick      Lesabre      Custom_Sedan_4D    Sedan        6         3.8                   1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Sedan        Buick      Lesabre      Limited_Sedan_4D   Sedan        6         3.8                   1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Sedan        Buick      Park_Avenue  Sedan_4D           Sedan        6         3.8                   2              2              0          1.000          0.000          1.000          1.000          1.000          0.000          1.000          1.000               0.000
+        Sedan        Cadillac   CST-V        Sedan_4D           Sedan        8         5.7                   2              2              0          1.000          0.000          1.000          1.000          1.000          0.000          1.000          1.000               0.000
+        Sedan        Cadillac   CTS          Sedan_4D           Sedan        6         2.8                   2              2              0          1.000          0.000          1.000          1.000          1.000          0.000          1.000          1.000               0.000
+        Sedan        Cadillac   Deville      DHS_Sedan_4D       Sedan        8         4.6                   2              2              0          1.000          0.000          1.000          1.000          1.000          0.000          1.000          1.000               0.000
+        Sedan        Cadillac   STS-V6       Sedan_4D           Sedan        6         3.6                   2              2              0          1.000          0.000          1.000          1.000          1.000          0.000          1.000          1.000               0.000
+        Sedan        Cadillac   STS-V8       Sedan_4D           Sedan        8         4.6                   2              2              0          1.000          0.000          1.000          1.000          1.000          0.000          1.000          1.000               0.000
+        Sedan        Chevrolet  AVEO         LS_Sedan_4D        Sedan        4         1.6                   1              1              0          0.000              .          0.000          0.000          0.000          0.000              .              .                   .
+        Sedan        Chevrolet  AVEO         LT_Sedan_4D        Sedan        4         1.6                   1              1              0          0.000              .          0.000          0.000          0.000          0.000              .              .                   .
+        Sedan        Chevrolet  Cavalier     LS_Sport_Sedan_4D  Sedan        4         2.2                   2              2              0          0.500          0.707          0.500          0.000          1.000          1.000         -5.853          6.853             141.421
+        Sedan        Chevrolet  Classic      Sedan_4D           Sedan        4         2.2                   2              2              0          1.000          0.000          1.000          1.000          1.000          0.000          1.000          1.000               0.000
+        Sedan        Chevrolet  Cobalt       LS_Sedan_4D        Sedan        4         2.2                   1              1              0          0.000              .          0.000          0.000          0.000          0.000              .              .                   .
+        Sedan        Chevrolet  Impala       SS_Sedan_4D        Sedan        6         3.8                   2              2              0          1.000          0.000          1.000          1.000          1.000          0.000          1.000          1.000               0.000
+        Sedan        Pontiac    Bonneville   SE_Sedan_4D        Sedan        6         3.8                   1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Sedan        Pontiac    Bonneville   SLE_Sedan_4D       Sedan        6         3.8                   1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Sedan        Pontiac    G6           GT_Sedan_4D        Sedan        6         3.5                   1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Sedan        Pontiac    G6           Sedan_4D           Sedan        6         3.5                   1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Sedan        Pontiac    Grand_Prix   GTP_Sedan_4D       Sedan        6         3.8                   1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Sedan        Pontiac    Grand_Prix   Sedan_4D           Sedan        6         3.8                   1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Sedan        SAAB       9_3          Linear_Sedan_4D    Sedan        4         2                     1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Sedan        SAAB       9_5          Arc_Sedan_4D       Sedan        4         2.3                   1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Sedan        SAAB       9_5_HO       Aero_Sedan_4D      Sedan        4         2.3                   1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Wagon        Pontiac    Vibe         GT_Sportwagon      Wagon        4         1.8                   1              1              0          0.000              .          0.000          0.000          0.000          0.000              .              .                   .
+        Wagon        Pontiac    Vibe         Sportwagon_4D      Wagon        4         1.8                   1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Wagon        SAAB       9-2X_AWD     Linear_Wagon_4D    Wagon        4         2.5                   2              2              0          1.000          0.000          1.000          1.000          1.000          0.000          1.000          1.000               0.000
+        Wagon        SAAB       9_5          Arc_Wagon_4D       Wagon        4         2.3                   1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Wagon        SAAB       9_5_HO       Aero_Wagon_4D      Wagon        4         2.3                   1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+                                               Analysis Variable : Sound
+
+                                                                                                             N                                                                                                                            CL for Mean    CL for Mean
+        Type         Make       Model        Trim               Type         Cylinder  Liter               Obs              N         N Miss           Mean        Std Dev         Median        Minimum        Maximum          Range      Lower 95%      Upper 95%  Coeff of Variation
+        --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+        Convertible  Cadillac   XLR-V8       Hardtop_Conv_2D    Convertible  8         4.6                   2              2              0          1.000          0.000          1.000          1.000          1.000          0.000          1.000          1.000               0.000
+        Convertible  Chevrolet  Corvette     Conv_2D            Convertible  8         6                     1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Convertible  SAAB       9_3          Linear_Conv_2D     Convertible  4         2                     1              1              0          0.000              .          0.000          0.000          0.000          0.000              .              .                   .
+        Convertible  SAAB       9_3_HO       Aero_Conv_2D       Convertible  4         2                     1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Convertible  SAAB       9_3_HO       Arc_Conv_2D        Convertible  4         2                     1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Coupe        Chevrolet  Cobalt       LS_Coupe_2D        Coupe        4         2.2                   1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Coupe        Chevrolet  Corvette     Coupe_2D           Coupe        8         6                     1              1              0          0.000              .          0.000          0.000          0.000          0.000              .              .                   .
+        Coupe        Chevrolet  Monte_Carlo  LS_Coupe_2D        Coupe        6         3.8                   1              1              0          0.000              .          0.000          0.000          0.000          0.000              .              .                   .
+        Coupe        Chevrolet  Monte_Carlo  SS_Coupe_2D        Coupe        6         3.8                   1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Coupe        Pontiac    GTO          Coupe_2D           Coupe        8         5.7                   2              2              0          1.000          0.000          1.000          1.000          1.000          0.000          1.000          1.000               0.000
+        Coupe        Pontiac    Grand_Am     GT_Coupe_2D        Coupe        6         3.4                   2              2              0          1.000          0.000          1.000          1.000          1.000          0.000          1.000          1.000               0.000
+        Coupe        Pontiac    Sunfire      Coupe_2D           Coupe        4         2.2                   2              2              0          1.000          0.000          1.000          1.000          1.000          0.000          1.000          1.000               0.000
+        Hatchback    Chevrolet  Malibu       LS_MAXX_Hback_4D   Hatchback    6         3.5                   1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Hatchback    Chevrolet  Malibu       MAXX_Hback_4D      Hatchback    6         3.5                   1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Sedan        Buick      Century      Sedan_4D           Sedan        6         3.1                   2              2              0          1.000          0.000          1.000          1.000          1.000          0.000          1.000          1.000               0.000
+        Sedan        Buick      Lacrosse     CXS_Sedan_4D       Sedan        6         3.8                   1              1              0          0.000              .          0.000          0.000          0.000          0.000              .              .                   .
+        Sedan        Buick      Lacrosse     CX_Sedan_4D        Sedan        6         3.6                   1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Sedan        Buick      Lesabre      Custom_Sedan_4D    Sedan        6         3.8                   1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Sedan        Buick      Lesabre      Limited_Sedan_4D   Sedan        6         3.8                   1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Sedan        Buick      Park_Avenue  Sedan_4D           Sedan        6         3.8                   2              2              0          0.500          0.707          0.500          0.000          1.000          1.000         -5.853          6.853             141.421
+        Sedan        Cadillac   CST-V        Sedan_4D           Sedan        8         5.7                   2              2              0          0.500          0.707          0.500          0.000          1.000          1.000         -5.853          6.853             141.421
+        Sedan        Cadillac   CTS          Sedan_4D           Sedan        6         2.8                   2              2              0          1.000          0.000          1.000          1.000          1.000          0.000          1.000          1.000               0.000
+        Sedan        Cadillac   Deville      DHS_Sedan_4D       Sedan        8         4.6                   2              2              0          0.000          0.000          0.000          0.000          0.000          0.000          0.000          0.000                   .
+        Sedan        Cadillac   STS-V6       Sedan_4D           Sedan        6         3.6                   2              2              0          0.500          0.707          0.500          0.000          1.000          1.000         -5.853          6.853             141.421
+        Sedan        Cadillac   STS-V8       Sedan_4D           Sedan        8         4.6                   2              2              0          0.500          0.707          0.500          0.000          1.000          1.000         -5.853          6.853             141.421
+        Sedan        Chevrolet  AVEO         LS_Sedan_4D        Sedan        4         1.6                   1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Sedan        Chevrolet  AVEO         LT_Sedan_4D        Sedan        4         1.6                   1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Sedan        Chevrolet  Cavalier     LS_Sport_Sedan_4D  Sedan        4         2.2                   2              2              0          1.000          0.000          1.000          1.000          1.000          0.000          1.000          1.000               0.000
+        Sedan        Chevrolet  Classic      Sedan_4D           Sedan        4         2.2                   2              2              0          1.000          0.000          1.000          1.000          1.000          0.000          1.000          1.000               0.000
+        Sedan        Chevrolet  Cobalt       LS_Sedan_4D        Sedan        4         2.2                   1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Sedan        Chevrolet  Impala       SS_Sedan_4D        Sedan        6         3.8                   2              2              0          0.500          0.707          0.500          0.000          1.000          1.000         -5.853          6.853             141.421
+        Sedan        Pontiac    Bonneville   SE_Sedan_4D        Sedan        6         3.8                   1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Sedan        Pontiac    Bonneville   SLE_Sedan_4D       Sedan        6         3.8                   1              1              0          0.000              .          0.000          0.000          0.000          0.000              .              .                   .
+        Sedan        Pontiac    G6           GT_Sedan_4D        Sedan        6         3.5                   1              1              0          0.000              .          0.000          0.000          0.000          0.000              .              .                   .
+        Sedan        Pontiac    G6           Sedan_4D           Sedan        6         3.5                   1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Sedan        Pontiac    Grand_Prix   GTP_Sedan_4D       Sedan        6         3.8                   1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Sedan        Pontiac    Grand_Prix   Sedan_4D           Sedan        6         3.8                   1              1              0          0.000              .          0.000          0.000          0.000          0.000              .              .                   .
+        Sedan        SAAB       9_3          Linear_Sedan_4D    Sedan        4         2                     1              1              0          0.000              .          0.000          0.000          0.000          0.000              .              .                   .
+        Sedan        SAAB       9_5          Arc_Sedan_4D       Sedan        4         2.3                   1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Sedan        SAAB       9_5_HO       Aero_Sedan_4D      Sedan        4         2.3                   1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Wagon        Pontiac    Vibe         GT_Sportwagon      Wagon        4         1.8                   1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Wagon        Pontiac    Vibe         Sportwagon_4D      Wagon        4         1.8                   1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Wagon        SAAB       9-2X_AWD     Linear_Wagon_4D    Wagon        4         2.5                   2              2              0          0.500          0.707          0.500          0.000          1.000          1.000         -5.853          6.853             141.421
+        Wagon        SAAB       9_5          Arc_Wagon_4D       Wagon        4         2.3                   1              1              0          0.000              .          0.000          0.000          0.000          0.000              .              .                   .
+        Wagon        SAAB       9_5_HO       Aero_Wagon_4D      Wagon        4         2.3                   1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+                                              Analysis Variable : Leather
+
+                                                                                                             N                                                                                                                            CL for Mean    CL for Mean
+        Type         Make       Model        Trim               Type         Cylinder  Liter               Obs              N         N Miss           Mean        Std Dev         Median        Minimum        Maximum          Range      Lower 95%      Upper 95%  Coeff of Variation
+        --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+        Convertible  Cadillac   XLR-V8       Hardtop_Conv_2D    Convertible  8         4.6                   2              2              0          1.000          0.000          1.000          1.000          1.000          0.000          1.000          1.000               0.000
+        Convertible  Chevrolet  Corvette     Conv_2D            Convertible  8         6                     1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Convertible  SAAB       9_3          Linear_Conv_2D     Convertible  4         2                     1              1              0          0.000              .          0.000          0.000          0.000          0.000              .              .                   .
+        Convertible  SAAB       9_3_HO       Aero_Conv_2D       Convertible  4         2                     1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Convertible  SAAB       9_3_HO       Arc_Conv_2D        Convertible  4         2                     1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Coupe        Chevrolet  Cobalt       LS_Coupe_2D        Coupe        4         2.2                   1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Coupe        Chevrolet  Corvette     Coupe_2D           Coupe        8         6                     1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Coupe        Chevrolet  Monte_Carlo  LS_Coupe_2D        Coupe        6         3.8                   1              1              0          0.000              .          0.000          0.000          0.000          0.000              .              .                   .
+        Coupe        Chevrolet  Monte_Carlo  SS_Coupe_2D        Coupe        6         3.8                   1              1              0          0.000              .          0.000          0.000          0.000          0.000              .              .                   .
+        Coupe        Pontiac    GTO          Coupe_2D           Coupe        8         5.7                   2              2              0          1.000          0.000          1.000          1.000          1.000          0.000          1.000          1.000               0.000
+        Coupe        Pontiac    Grand_Am     GT_Coupe_2D        Coupe        6         3.4                   2              2              0          1.000          0.000          1.000          1.000          1.000          0.000          1.000          1.000               0.000
+        Coupe        Pontiac    Sunfire      Coupe_2D           Coupe        4         2.2                   2              2              0          1.000          0.000          1.000          1.000          1.000          0.000          1.000          1.000               0.000
+        Hatchback    Chevrolet  Malibu       LS_MAXX_Hback_4D   Hatchback    6         3.5                   1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Hatchback    Chevrolet  Malibu       MAXX_Hback_4D      Hatchback    6         3.5                   1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Sedan        Buick      Century      Sedan_4D           Sedan        6         3.1                   2              2              0          0.500          0.707          0.500          0.000          1.000          1.000         -5.853          6.853             141.421
+        Sedan        Buick      Lacrosse     CXS_Sedan_4D       Sedan        6         3.8                   1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Sedan        Buick      Lacrosse     CX_Sedan_4D        Sedan        6         3.6                   1              1              0          0.000              .          0.000          0.000          0.000          0.000              .              .                   .
+        Sedan        Buick      Lesabre      Custom_Sedan_4D    Sedan        6         3.8                   1              1              0          0.000              .          0.000          0.000          0.000          0.000              .              .                   .
+        Sedan        Buick      Lesabre      Limited_Sedan_4D   Sedan        6         3.8                   1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Sedan        Buick      Park_Avenue  Sedan_4D           Sedan        6         3.8                   2              2              0          0.000          0.000          0.000          0.000          0.000          0.000          0.000          0.000                   .
+        Sedan        Cadillac   CST-V        Sedan_4D           Sedan        8         5.7                   2              2              0          1.000          0.000          1.000          1.000          1.000          0.000          1.000          1.000               0.000
+        Sedan        Cadillac   CTS          Sedan_4D           Sedan        6         2.8                   2              2              0          1.000          0.000          1.000          1.000          1.000          0.000          1.000          1.000               0.000
+        Sedan        Cadillac   Deville      DHS_Sedan_4D       Sedan        8         4.6                   2              2              0          1.000          0.000          1.000          1.000          1.000          0.000          1.000          1.000               0.000
+        Sedan        Cadillac   STS-V6       Sedan_4D           Sedan        6         3.6                   2              2              0          1.000          0.000          1.000          1.000          1.000          0.000          1.000          1.000               0.000
+        Sedan        Cadillac   STS-V8       Sedan_4D           Sedan        8         4.6                   2              2              0          1.000          0.000          1.000          1.000          1.000          0.000          1.000          1.000               0.000
+        Sedan        Chevrolet  AVEO         LS_Sedan_4D        Sedan        4         1.6                   1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Sedan        Chevrolet  AVEO         LT_Sedan_4D        Sedan        4         1.6                   1              1              0          0.000              .          0.000          0.000          0.000          0.000              .              .                   .
+        Sedan        Chevrolet  Cavalier     LS_Sport_Sedan_4D  Sedan        4         2.2                   2              2              0          1.000          0.000          1.000          1.000          1.000          0.000          1.000          1.000               0.000
+        Sedan        Chevrolet  Classic      Sedan_4D           Sedan        4         2.2                   2              2              0          1.000          0.000          1.000          1.000          1.000          0.000          1.000          1.000               0.000
+        Sedan        Chevrolet  Cobalt       LS_Sedan_4D        Sedan        4         2.2                   1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Sedan        Chevrolet  Impala       SS_Sedan_4D        Sedan        6         3.8                   2              2              0          0.500          0.707          0.500          0.000          1.000          1.000         -5.853          6.853             141.421
+        Sedan        Pontiac    Bonneville   SE_Sedan_4D        Sedan        6         3.8                   1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Sedan        Pontiac    Bonneville   SLE_Sedan_4D       Sedan        6         3.8                   1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Sedan        Pontiac    G6           GT_Sedan_4D        Sedan        6         3.5                   1              1              0          0.000              .          0.000          0.000          0.000          0.000              .              .                   .
+        Sedan        Pontiac    G6           Sedan_4D           Sedan        6         3.5                   1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Sedan        Pontiac    Grand_Prix   GTP_Sedan_4D       Sedan        6         3.8                   1              1              0          0.000              .          0.000          0.000          0.000          0.000              .              .                   .
+        Sedan        Pontiac    Grand_Prix   Sedan_4D           Sedan        6         3.8                   1              1              0          0.000              .          0.000          0.000          0.000          0.000              .              .                   .
+        Sedan        SAAB       9_3          Linear_Sedan_4D    Sedan        4         2                     1              1              0          0.000              .          0.000          0.000          0.000          0.000              .              .                   .
+        Sedan        SAAB       9_5          Arc_Sedan_4D       Sedan        4         2.3                   1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Sedan        SAAB       9_5_HO       Aero_Sedan_4D      Sedan        4         2.3                   1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Wagon        Pontiac    Vibe         GT_Sportwagon      Wagon        4         1.8                   1              1              0          0.000              .          0.000          0.000          0.000          0.000              .              .                   .
+        Wagon        Pontiac    Vibe         Sportwagon_4D      Wagon        4         1.8                   1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Wagon        SAAB       9-2X_AWD     Linear_Wagon_4D    Wagon        4         2.5                   2              2              0          0.500          0.707          0.500          0.000          1.000          1.000         -5.853          6.853             141.421
+        Wagon        SAAB       9_5          Arc_Wagon_4D       Wagon        4         2.3                   1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        Wagon        SAAB       9_5_HO       Aero_Wagon_4D      Wagon        4         2.3                   1              1              0          1.000              .          1.000          1.000          1.000          0.000              .              .                   .
+        --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+                                                        Appendex
+                                      Summary Statistics of each numerical values
+
+                                                  The MEANS Procedure
+
+ Variable        N   N Miss           Mean        Std Dev         Median        Minimum        Maximum          Range
+ --------------------------------------------------------------------------------------------------------------------
+ Price          60        0      25328.028      11770.375      22560.790      11169.920      70755.470      59585.550
+ Mileage        60        0      20511.983       9089.944      20685.000        583.000      48991.000      48408.000
+ Cruise         60        0          0.883          0.324          1.000          0.000          1.000          1.000
+ Sound          60        0          0.717          0.454          1.000          0.000          1.000          1.000
+ Leather        60        0          0.733          0.446          1.000          0.000          1.000          1.000
+ --------------------------------------------------------------------------------------------------------------------
+
+                                                        Appendex
+                                     Summary Statistics of each categorical values
+
+                                                  The MEANS Procedure
+
+ Variable        N   N Miss           Mean        Std Dev         Median        Minimum        Maximum          Range
+ --------------------------------------------------------------------------------------------------------------------
+ Price          60        0      25328.028      11770.375      22560.790      11169.920      70755.470      59585.550
+ Mileage        60        0      20511.983       9089.944      20685.000        583.000      48991.000      48408.000
+ Cruise         60        0          0.883          0.324          1.000          0.000          1.000          1.000
+ Sound          60        0          0.717          0.454          1.000          0.000          1.000          1.000
+ Leather        60        0          0.733          0.446          1.000          0.000          1.000          1.000
+ --------------------------------------------------------------------------------------------------------------------
+
+                                                        Appendex
+                                     Summary Statistics of each categorical values
+
+                                                        Appendex
+                                     Summary Statistics of each categorical values
+
+                                                        Appendex
+                                     Summary Statistics of each categorical values
+
+                                                        Appendex
+                                                      Loess plots
+
+
+                                                  The LOESS Procedure
+
+Dependent Variable: Price
+Number of Observations: 60
+Smoothing Parameter: 0.1000
+Smoothing Parameter: 0.2000
+Smoothing Parameter: 0.4000
+Smoothing Parameter: 0.6000
+Smoothing Parameter: 0.8000
+Smoothing Parameter: 1.0000
+Degree of Local Polynomials: 1
+
+Fit Summary
+-----------
+Residual Sum of Squares: 3685011463.961409
+Equivalent Number of Parameters: 6.00
+AICC: 1262.4182
+GCV: 75823281.151469
+
+Output Statistics
+Obs        Smoothed     Residual       Fitted
+---        --------     --------       ------
+1        19087.2783   -1545.2383   19087.2783
+2        27787.1192  -11434.0192   27787.1192
+3        17138.3070   -3976.3670   17138.3070
+4        25628.8787   -5580.9287   25628.8787
+5        37738.8967    6466.9833   37738.8967
+6        19134.3150    -176.4250   19134.3150
+7        70591.3301     164.1399   70591.3301
+8        28194.4197      -8.6397   28194.4197
+9        29220.6696    -442.7096   29220.6696
+10       21523.8511   -7978.8211   21523.8511
+11       21832.2436    1062.1964   21832.2436
+12       25871.4234  -13041.3234   25871.4234
+13       20435.8919    9956.8581   20435.8919
+14       24514.2398   24733.9202   24514.2398
+15       17019.6921     788.5079   17019.6921
+16       28209.8168    3759.2532   28209.8168
+17       24549.7735   10189.4365   24549.7735
+18       27751.6148   -1413.7848   27751.6148
+19       24583.0645  -10884.0245   24583.0645
+20       32312.4080  -10929.3380   32312.4080
+21       23660.5677    8559.0223   23660.5677
+22       19222.4625   -1908.3625   19222.4625
+23       20677.8203    2473.7297   20677.8203
+24       22027.0872  -10709.0772   22027.0872
+25       25475.7847   -2814.7347   25475.7847
+26       18578.8242   -1063.4242   18578.8242
+27       20665.0855    -538.0455   20665.0855
+28       16100.3396   -4930.4196   16100.3396
+29       23313.0388   20061.0112   23313.0388
+30       28376.7532     301.3268   28376.7532
+31       17686.4716   -5220.9616   17686.4716
+32       15637.3922    1222.6978   15637.3922
+33       28250.7530   10046.7070   28250.7530
+34       23926.8365    -597.6265   23926.8365
+35       28458.1959    4900.5741   28458.1959
+36       21523.0213    -292.0413   21523.0213
+37       40161.1990    -359.6490   40161.1990
+38       14277.4132    -589.4132   14277.4132
+39       17799.0175   -2545.1475   17799.0175
+40       21453.0503    6587.0797   21453.0503
+41       18875.6795    4398.8005   18875.6795
+42       22641.7288   -5849.0488   22641.7288
+43       33544.7951    3426.1049   33544.7951
+44       27176.7869   11031.7131   27176.7869
+45       27911.1534  -15532.0234   27911.1534
+46       21577.6972    1915.3828   21577.6972
+47       14912.3075     709.8125   14912.3075
+48       27030.0872   -7388.3472   27030.0872
+49       27679.2641   24322.7259   27679.2641
+50       30013.1949   10953.4151   30013.1949
+51       18852.5538   -2873.5438   18852.5538
+52       17577.9491    4652.0809   17577.9491
+53       20504.8403   -2731.8703   20504.8403
+54       25279.3493     247.6607   25279.3493
+55       38993.0344    1342.7056   38993.0344
+56       18364.3601    4096.1699   18364.3601
+57       17973.4520   -3706.5420   17973.4520
+58       37890.1346   -6887.4046   37890.1346
+59       28472.3581    1435.8219   28472.3581
+60       19705.4886   -1547.4086   19705.4886
+
+                                                        Appendex
+                                                      Loess plots
+
+The GLMSELECT Procedure
+
+
+Dependent Variable: Price
+
+
+Number of Observations Used: 60
+
+                  Class Level Information                  
+
+   Class    Levels                                   Values
+--------  --------  ---------------------------------------
+   make_         3                                    1 2 3
+    type         5  Convertible Coupe Hatchback Sedan Wagon
+  model_         3                                    1 2 3
+   trim_         3                                    1 2 3
+cylinder         3                                    4 6 8
+   doors         2                                      2 4
+  liter_         2                                      1 2
+  cruise         2                                      0 1
+   sound         2                                      0 1
+ leather         2                                      0 1
+
+                                  Parameter Estimates                                   
+
+Parameter            Estimate  Standard Error   t Value  Pr > |t|  Standardized Estimate
+----------------  -----------  --------------  --------  --------  ---------------------
+Intercept          7196.10549       291.92731     24.65    <.0001                      .
+Mileage              -0.22844        0.051862     -4.40    <.0001               -0.17642
+Make_ 1           -4695.37082      1600.28144     -2.93    0.0054                      .
+Make_ 2            6985.09207      1459.18271      4.79    <.0001                      .
+Make_ 3            4906.38425      2039.56531      2.41    0.0206                      .
+Model_ 1          -2876.40033      1494.00697     -1.93    0.0610                      .
+Model_ 2           2069.14450       963.80090      2.15    0.0376                      .
+Model_ 3           8003.36132      1813.95730      4.41    <.0001                      .
+Trim_ 1            3510.82808      1207.27512      2.91    0.0058                      .
+Trim_ 2            3373.23214       897.24085      3.76    0.0005                      .
+Trim_ 3             312.04528      1591.41373      0.20    0.8455                      .
+Type Convertible   9216.24205      1747.68303      5.27    <.0001                      .
+Type Coupe        -3608.51103      1453.94029     -2.48    0.0172                      .
+Type Hatchback     -249.18434      2147.87441     -0.12    0.9082                      .
+Type Sedan         -395.61004      1076.71388     -0.37    0.7151                      .
+Type Wagon         2233.16886      1448.80833      1.54    0.1307                      .
+Cylinder 4        -2750.10246      1421.93905     -1.93    0.0599                      .
+Cylinder 6          882.13714       962.36213      0.92    0.3646                      .
+Cylinder 8         9064.07081      1603.40356      5.65    <.0001                      .
+Liter_ 1           4831.92536      1297.91737      3.72    0.0006                      .
+Liter_ 2           2364.18013      1211.68743      1.95    0.0577                      .
+Doors 2            5607.73102       622.42903      9.01    <.0001                      .
+Doors 4            1588.37447       583.98187      2.72    0.0095                      .
+Cruise 0           2838.42189       992.08409      2.86    0.0066                      .
+Cruise 1           4357.68361       893.12068      4.88    <.0001                      .
+Sound 0            3222.22157       627.29306      5.14    <.0001                      .
+Sound 1            3973.88392       631.44208      6.29    <.0001                      .
+Leather 0          3760.60133       642.80097      5.85    <.0001                      .
+Leather 1          3435.50416       574.85694      5.98    <.0001                      .
+
+R-Square            0.9468    Adj R-Sq            0.9253
+
+
+Output Design Matrix Dataset: Work.reg_design
+
+                                                        Appendex
+                                                      Loess plots
+
+                     The GLM Procedure                     
+                  Class Level Information                  
+
+Class       Levels  Values                                 
+--------  --------  ---------------------------------------
+Make_            3  1 2 3                                  
+Type             5  Convertible Coupe Hatchback Sedan Wagon
+Model_           3  1 2 3                                  
+Trim_            3  1 2 3                                  
+Cylinder         3  4 6 8                                  
+Doors            2  2 4                                    
+Liter_           2  1 2                                    
+Cruise           2  0 1                                    
+Sound            2  0 1                                    
+Leather          2  0 1                                    
+
+Number of Observations Read        60
+Number of Observations Used        60
+
+                               The GLM Procedure                                
+                           Dependent Variable: price                            
+
+Source                 DF    Sum of Squares      Mean Square   F Value    Pr > F
+---------------  --------  ----------------  ---------------  --------  --------
+Model                  17  7739045415.06686  455237965.59217     43.96    <.0001
+Error                  42   434916677.33184   10355158.98409                    
+Corrected Total        59  8173962092.39870                                     
+
+R-Square  Coeff Var     Root MSE    Price Mean
+--------  ---------  -----------  ------------
+0.946792   12.70507  3217.943285  25328.028167
+
+Source          DF         Type I SS       Mean Square   F Value    Pr > F
+--------  --------  ----------------  ----------------  --------  --------
+Mileage          1    85386638.26275    85386638.26275      8.25    0.0064
+Make_            2  5325508066.11131  2662754033.05565    257.14    <.0001
+Model_           2  1505181045.37016   752590522.68508     72.68    <.0001
+Trim_            2   220929384.17885   110464692.08943     10.67    0.0002
+Type             4   368763277.32376    92190819.33094      8.90    <.0001
+Cylinder         2   214710856.81201   107355428.40601     10.37    0.0002
+Liter_           1     8220979.25074     8220979.25074      0.79    0.3780
+Cruise           1     6381964.80529     6381964.80529      0.62    0.4368
+Sound            1     3182638.77688     3182638.77688      0.31    0.5823
+Leather          1      780564.17511      780564.17511      0.08    0.7850
+
