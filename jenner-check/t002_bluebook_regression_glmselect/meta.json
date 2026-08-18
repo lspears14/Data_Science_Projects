@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_bluebook_regression_glmselect",
+  "source_file": "BlueBook Regression Analysis in SAS/BlueBook_Regression_Report_Code.sas",
+  "source_blob_sha": "77632624a1f50a463317bb999a837c2744d99ac0",
+  "source_commit": "6ca38c6b580450d46ab6b03f0ccbd58fb526ea73",
+  "notes": "Author's Kelley-Blue-Book-style used-car regression workflow: PROC MEANS descriptives, PROC SGSCATTER/SGPLOT, PROC LOESS, the Model_/Make_/Trim_/Liter_ recode DATA steps, PROC GLMSELECT with OUTDESIGN=, and a diagnostic PROC GLM refit -- all unmodified logic. Two mechanical substitutions: (1) the PROC IMPORT of a local network Excel path (\\\\Client\\C$\\...) was replaced with an inline DATALINES load of 60 real rows sampled from the same 'Cars Lab Data' workbook shipped in this repo (all 5 Makes, all 30 Models represented); (2) two syntax typos in the author's own script were corrected to the documented SAS 9.4 option spelling (PROC LOESS 'plot(only)=' -> 'plots=(only fitplot)'; PROC GLMSELECT 'plot=all' -> 'plots=all'). Dropped the trailing PROC REG/PROC CORR block that references the &_GLSMOD macro variable PROC GLMSELECT's OUTDESIGN= is documented to create (SAS/STAT 9.4 User's Guide) -- Jenner does not yet populate it; filed as a regression test (EastAgile/jenner-language #18871) rather than shipped here, since only passing bundles ship."
+}

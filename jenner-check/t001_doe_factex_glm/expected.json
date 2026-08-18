@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-18T04:30:00Z",
+  "_captured_run_id": "r_9156168b40724538bc5d873a03b32cb1",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC FACTEX",
+    "NOTE: Design written (16 runs, 5 factors)",
+    "NOTE: Read 26 rows from DATALINES.",
+    "NOTE: Wrote report (26 rows, 7 columns).",
+    "NOTE: PROC GLM data=report"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

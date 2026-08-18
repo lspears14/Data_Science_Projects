@@ -1,0 +1,377 @@
+
+                    The FACTEX Procedure
+                    Design Examination
+
+  Number of runs:      16
+  Number of factors:   5
+  D-efficiency:        100.0%
+  Orthogonal:          Yes
+
+  Confounding Pattern:
+
+
+
+                    The FACTEX Procedure
+
+  Factors:    5
+  Runs:       16
+  Resolution: 5
+
+  Run        A        B        C        D        E
+  --- -------- -------- -------- -------- --------
+    1       -1       -1       -1       -1        1
+    2       -1       -1       -1        1       -1
+    3       -1       -1        1       -1       -1
+    4       -1       -1        1        1        1
+    5       -1        1       -1       -1       -1
+    6       -1        1       -1        1        1
+    7       -1        1        1       -1        1
+    8       -1        1        1        1       -1
+    9        1       -1       -1       -1       -1
+   10        1       -1       -1        1        1
+   11        1       -1        1       -1        1
+   12        1       -1        1        1       -1
+   13        1        1       -1       -1        1
+   14        1        1       -1        1       -1
+   15        1        1        1       -1       -1
+   16        1        1        1        1        1
+
+
+
+  Obs   A   B   C   D   E
+-----  --  --  --  --  --
+    1  -1  -1  -1  -1   1
+    2  -1  -1  -1   1  -1
+    3  -1  -1   1  -1  -1
+    4  -1  -1   1   1   1
+    5  -1   1  -1  -1  -1
+    6  -1   1  -1   1   1
+    7  -1   1   1  -1   1
+    8  -1   1   1   1  -1
+    9   1  -1  -1  -1  -1
+   10   1  -1  -1   1   1
+   11   1  -1   1  -1   1
+   12   1  -1   1   1  -1
+   13   1   1  -1  -1   1
+   14   1   1  -1   1  -1
+   15   1   1   1  -1  -1
+   16   1   1   1   1   1
+
+     The GLM Procedure      
+  Class Level Information   
+
+Class       Levels  Values  
+--------  --------  --------
+WATER            2  -1 1    
+TEMP             2  -1 1    
+ACID             2  -1 1    
+SIZE             2  -1 1    
+TIME             2  -1 1    
+
+Number of Observations Read        26
+Number of Observations Used        26
+
+                            The GLM Procedure                             
+                          Dependent Variable: ph                          
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                  15        44.49180      2.96612     16.74    <.0001
+Error                  10         1.77215      0.17722                    
+Corrected Total        25        46.26395                                 
+
+R-Square  Coeff Var  Root MSE   pH Mean
+--------  ---------  --------  --------
+0.961695    7.38144  0.420969  5.703077
+
+Source            DF  Type I SS  Mean Square   F Value    Pr > F
+----------  --------  ---------  -----------  --------  --------
+WATER              1   13.87017     13.87017     78.27    <.0001
+TEMP               1    0.16400      0.16400      0.93    0.3587
+ACID               1    5.26621      5.26621     29.72    0.0003
+SIZE               1    1.10067      1.10067      6.21    0.0319
+TIME               1    1.88575      1.88575     10.64    0.0085
+WATER:TEMP         1    6.37385      6.37385     35.97    0.0001
+WATER:ACID         1    0.26492      0.26492      1.49    0.2495
+WATER:SIZE         1    0.85551      0.85551      4.83    0.0527
+WATER:TIME         1    0.00157      0.00157      0.01    0.9268
+TEMP:ACID          1    0.10836      0.10836      0.61    0.4523
+TEMP:SIZE          1    0.80300      0.80300      4.53    0.0592
+TEMP:TIME          1    2.40550      2.40550     13.57    0.0042
+ACID:SIZE          1    3.16442      3.16442     17.86    0.0018
+ACID:TIME          1    7.75320      7.75320     43.75    <.0001
+SIZE:TIME          1    0.47466      0.47466      2.68    0.1328
+
+Source            DF  Type III SS  Mean Square   F Value    Pr > F
+----------  --------  -----------  -----------  --------  --------
+WATER              1     12.11700     12.11700     68.37    <.0001
+TEMP               1      0.13866      0.13866      0.78    0.3972
+ACID               1      3.62538      3.62538     20.46    0.0011
+SIZE               1      1.71628      1.71628      9.68    0.0110
+TIME               1      0.28000      0.28000      1.58    0.2373
+WATER:TEMP         1      6.36120      6.36120     35.90    0.0001
+WATER:ACID         1      0.51711      0.51711      2.92    0.1184
+WATER:SIZE         1      0.11506      0.11506      0.65    0.4391
+WATER:TIME         1      0.48720      0.48720      2.75    0.1283
+TEMP:ACID          1      0.15246      0.15246      0.86    0.3755
+TEMP:SIZE          1      1.27500      1.27500      7.19    0.0230
+TEMP:TIME          1      2.13400      2.13400     12.04    0.0060
+ACID:SIZE          1      4.09920      4.09920     23.13    0.0007
+ACID:TIME          1      7.75320      7.75320     43.75    <.0001
+SIZE:TIME          1      0.47466      0.47466      2.68    0.1328
+
+   Least Squares Means for WATER   
+
+WATER     pH LSMEAN  Standard Error
+--------  ---------  --------------
+-1           4.9325          0.1289
+1            6.3756          0.1177
+
+Differences of Least Squares Means for WATER (Adjustment for Multiple Comparisons: Tukey)
+
+Comparison  Estimate  Standard Error   t Value  Pr > |t|     Adj P
+----------  --------  --------------  --------  --------  --------
+-1 - 1       -1.4431          0.1745     -8.27    <.0001    <.0001
+
+   Least Squares Means for TEMP    
+
+TEMP      pH LSMEAN  Standard Error
+--------  ---------  --------------
+-1           5.5769          0.1289
+1            5.7312          0.1177
+
+Differences of Least Squares Means for TEMP (Adjustment for Multiple Comparisons: Tukey)
+
+Comparison  Estimate  Standard Error   t Value  Pr > |t|     Adj P
+----------  --------  --------------  --------  --------  --------
+-1 - 1       -0.1544          0.1745     -0.88    0.3972    0.3972
+
+   Least Squares Means for ACID    
+
+ACID      pH LSMEAN  Standard Error
+--------  ---------  --------------
+-1           6.0487          0.1289
+1            5.2594          0.1177
+
+Differences of Least Squares Means for ACID (Adjustment for Multiple Comparisons: Tukey)
+
+Comparison  Estimate  Standard Error   t Value  Pr > |t|     Adj P
+----------  --------  --------------  --------  --------  --------
+-1 - 1        0.7894          0.1745      4.52    0.0011    0.0011
+
+   Least Squares Means for SIZE    
+
+SIZE      pH LSMEAN  Standard Error
+--------  ---------  --------------
+-1           5.3825          0.1234
+1            5.9256          0.1234
+
+Differences of Least Squares Means for SIZE (Adjustment for Multiple Comparisons: Tukey)
+
+Comparison  Estimate  Standard Error   t Value  Pr > |t|     Adj P
+----------  --------  --------------  --------  --------  --------
+-1 - 1       -0.5431          0.1745     -3.11    0.0110    0.0110
+
+   Least Squares Means for TIME    
+
+TIME      pH LSMEAN  Standard Error
+--------  ---------  --------------
+-1           5.5444          0.1116
+1            5.7638          0.1342
+
+Differences of Least Squares Means for TIME (Adjustment for Multiple Comparisons: Tukey)
+
+Comparison  Estimate  Standard Error   t Value  Pr > |t|     Adj P
+----------  --------  --------------  --------  --------  --------
+-1 - 1       -0.2194          0.1745     -1.26    0.2373    0.2373
+
+             Least Squares Means for WATER*TEMP             
+
+WATER     TEMP      pH LSMEAN  Standard Error  LSMEAN Number
+--------  --------  ---------  --------------  -------------
+-1        -1           4.3325          0.1969              1
+1         -1           6.8212          0.1664              2
+-1        1            5.5325          0.1664              3
+1         1            5.9300          0.1664              4
+
+   Least Squares Means for effect WATER*TEMP    
+      Pr > |t| for H0: LSMean(i)=LSMean(j)      
+
+i/j              1         2         3         4
+--------  --------  --------  --------  --------
+1                     <.0001    0.0009    0.0001
+2           <.0001              0.0003    0.0036
+3           0.0009    0.0003              0.1221
+4           0.0001    0.0036    0.1221          
+
+             Least Squares Means for WATER*ACID             
+
+WATER     ACID      pH LSMEAN  Standard Error  LSMEAN Number
+--------  --------  ---------  --------------  -------------
+-1        -1           5.4762          0.1969              1
+1         -1           6.6212          0.1664              2
+-1        1            4.3888          0.1664              3
+1         1            6.1300          0.1664              4
+
+   Least Squares Means for effect WATER*ACID    
+      Pr > |t| for H0: LSMean(i)=LSMean(j)      
+
+i/j              1         2         3         4
+--------  --------  --------  --------  --------
+1                     0.0013    0.0018    0.0296
+2           0.0013              <.0001    0.0634
+3           0.0018    <.0001              <.0001
+4           0.0296    0.0634    <.0001          
+
+             Least Squares Means for WATER*SIZE             
+
+WATER     SIZE      pH LSMEAN  Standard Error  LSMEAN Number
+--------  --------  ---------  --------------  -------------
+-1        -1           4.7313          0.1664              1
+1         -1           6.0337          0.1823              2
+-1        1            5.1338          0.1969              3
+1         1            6.7175          0.1488              4
+
+   Least Squares Means for effect WATER*SIZE    
+      Pr > |t| for H0: LSMean(i)=LSMean(j)      
+
+i/j              1         2         3         4
+--------  --------  --------  --------  --------
+1                     0.0004    0.1495    <.0001
+2           0.0004              0.0073    0.0157
+3           0.1495    0.0073              <.0001
+4           <.0001    0.0157    <.0001          
+
+             Least Squares Means for WATER*TIME             
+
+WATER     TIME      pH LSMEAN  Standard Error  LSMEAN Number
+--------  --------  ---------  --------------  -------------
+-1        -1           4.9675          0.1664              1
+1         -1           6.1213          0.1488              2
+-1        1            4.8975          0.1969              3
+1         1            6.6300          0.1823              4
+
+   Least Squares Means for effect WATER*TIME    
+      Pr > |t| for H0: LSMean(i)=LSMean(j)      
+
+i/j              1         2         3         4
+--------  --------  --------  --------  --------
+1                     0.0004    0.7915    <.0001
+2           0.0004              0.0006    0.0559
+3           0.7915    0.0006              <.0001
+4           <.0001    0.0559    <.0001          
+
+             Least Squares Means for TEMP*ACID              
+
+TEMP      ACID      pH LSMEAN  Standard Error  LSMEAN Number
+--------  --------  ---------  --------------  -------------
+-1        -1           6.0525          0.1823              1
+1         -1           6.0450          0.1823              2
+-1        1            5.1013          0.1823              3
+1         1            5.4175          0.1488              4
+
+    Least Squares Means for effect TEMP*ACID    
+      Pr > |t| for H0: LSMean(i)=LSMean(j)      
+
+i/j              1         2         3         4
+--------  --------  --------  --------  --------
+1                     0.9774    0.0042    0.0224
+2           0.9774              0.0044    0.0236
+3           0.0042    0.0044              0.2087
+4           0.0224    0.0236    0.2087          
+
+             Least Squares Means for TEMP*SIZE              
+
+TEMP      SIZE      pH LSMEAN  Standard Error  LSMEAN Number
+--------  --------  ---------  --------------  -------------
+-1        -1           5.0712          0.1823              1
+1         -1           5.6937          0.1664              2
+-1        1            6.0825          0.1823              3
+1         1            5.7688          0.1664              4
+
+    Least Squares Means for effect TEMP*SIZE    
+      Pr > |t| for H0: LSMean(i)=LSMean(j)      
+
+i/j              1         2         3         4
+--------  --------  --------  --------  --------
+1                     0.0303    0.0029    0.0180
+2           0.0303              0.1463    0.7565
+3           0.0029    0.1463              0.2324
+4           0.0180    0.7565    0.2324          
+
+             Least Squares Means for TEMP*TIME              
+
+TEMP      TIME      pH LSMEAN  Standard Error  LSMEAN Number
+--------  --------  ---------  --------------  -------------
+-1        -1           5.7700          0.1664              1
+1         -1           5.3187          0.1488              2
+-1        1            5.3838          0.1969              3
+1         1            6.1438          0.1823              4
+
+    Least Squares Means for effect TEMP*TIME    
+      Pr > |t| for H0: LSMean(i)=LSMean(j)      
+
+i/j              1         2         3         4
+--------  --------  --------  --------  --------
+1                     0.0708    0.1649    0.1609
+2           0.0708              0.7976    0.0057
+3           0.1649    0.7976              0.0178
+4           0.1609    0.0057    0.0178          
+
+             Least Squares Means for ACID*SIZE              
+
+ACID      SIZE      pH LSMEAN  Standard Error  LSMEAN Number
+--------  --------  ---------  --------------  -------------
+-1        -1           5.3575          0.1823              1
+1         -1           5.4075          0.1664              2
+-1        1            6.7400          0.1823              3
+1         1            5.1113          0.1664              4
+
+    Least Squares Means for effect ACID*SIZE    
+      Pr > |t| for H0: LSMean(i)=LSMean(j)      
+
+i/j              1         2         3         4
+--------  --------  --------  --------  --------
+1                     0.8435    0.0003    0.3419
+2           0.8435              0.0003    0.2367
+3           0.0003    0.0003              <.0001
+4           0.3419    0.2367    <.0001          
+
+             Least Squares Means for ACID*TIME              
+
+ACID      TIME      pH LSMEAN  Standard Error  LSMEAN Number
+--------  --------  ---------  --------------  -------------
+-1        -1           6.5163          0.1664              1
+1         -1           4.5725          0.1488              2
+-1        1            5.5813          0.1969              3
+1         1            5.9463          0.1823              4
+
+    Least Squares Means for effect ACID*TIME    
+      Pr > |t| for H0: LSMean(i)=LSMean(j)      
+
+i/j              1         2         3         4
+--------  --------  --------  --------  --------
+1                     <.0001    0.0046    0.0436
+2           <.0001              0.0022    0.0002
+3           0.0046    0.0022              0.2036
+4           0.0436    0.0002    0.2036          
+
+             Least Squares Means for SIZE*TIME              
+
+SIZE      TIME      pH LSMEAN  Standard Error  LSMEAN Number
+--------  --------  ---------  --------------  -------------
+-1        -1           5.1300          0.1488              1
+1         -1           5.9588          0.1664              2
+-1        1            5.6350          0.1969              3
+1         1            5.8925          0.1823              4
+
+    Least Squares Means for effect SIZE*TIME    
+      Pr > |t| for H0: LSMean(i)=LSMean(j)      
+
+i/j              1         2         3         4
+--------  --------  --------  --------  --------
+1                     0.0040    0.0680    0.0089
+2           0.0040              0.2377    0.7938
+3           0.0680    0.2377              0.3598
+4           0.0089    0.7938    0.3598          
+
